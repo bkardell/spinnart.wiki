@@ -1,1 +1,1 @@
-[the read me for more information](https://github.com/bkardell/spinnart/)
+[see the read me for more information](https://github.com/bkardell/spinnart/)
