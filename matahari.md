@@ -5,4 +5,6 @@ Until October 24th, 2015 submit an ~2 hour study/interpretation/piece of art ins
 ![A Photo of Mata Hari, artist unknown](https://raw.githubusercontent.com/bkardell/spinnart/master/images/1A.jpg)
 
 #Interpretations
-![~2 Hour 16"x20" Oil on Canvas Inspired by Photo of Mata Hari, by Brian Kardell](https://raw.githubusercontent.com/bkardell/spinnart/master/images/IMG_20151018_172454.jpg)
+
+* ~2 Hour 16"x20" Oil on Canvas Inspired by Photo of Mata Hari, by Brian Kardell
+![~2 Hour 16"x20" Oil on Canvas Inspired by Photo of Mata Hari, by Brian Kardell](https://pbs.twimg.com/media/CRoT8scUkAEc63A.jpg)
